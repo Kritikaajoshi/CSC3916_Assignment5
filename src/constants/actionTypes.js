@@ -1,0 +1,9 @@
+const actionTypes = {
+  USER_LOGGEDIN: 'USER_LOGGEDIN',
+  USER_LOGOUT: 'USER_LOGOUT',
+  FETCH_MOVIES: 'FETCH_MOVIES',
+  FETCH_MOVIE: 'FETCH_MOVIE',
+  SUBMIT_REVIEW: 'SUBMIT_REVIEW'
+};
+
+export default actionTypes;
