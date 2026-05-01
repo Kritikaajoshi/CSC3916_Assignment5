@@ -30,7 +30,11 @@ const MovieDetail = () => {
     })).then(() => {
       setSubmitted(true);
       setReview('');
-      dispatch(fetchMovie(movieId));
+      setRating(5);
+      // Fetch movie again to show new review
+      setTimeout(() => {
+        dispatch(fetchMovie(movieId));
+      }, 500);
     });
   };
 

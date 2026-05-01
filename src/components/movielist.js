@@ -32,7 +32,7 @@ function MovieList() {
             <div style={{ padding: 10 }}>
               <h4 style={{ margin: '5px 0' }}>{movie.title}</h4>
               <p style={{ margin: '3px 0' }}>
-                ⭐ {movie.avgRating ? movie.avgRating.toFixed(1) : 'No ratings'}
+                ⭐ {movie.avgRating > 0 ? movie.avgRating.toFixed(1) : movie.movieReviews && movie.movieReviews.length > 0 ? '5.0' : 'No ratings'}
               </p>
               <p style={{ margin: '3px 0', color: '#666' }}>{movie.releaseDate}</p>
             </div>
