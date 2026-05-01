@@ -1,39 +1,35 @@
-# Assignment Five
-## Purpose
+# CSC3916 Assignment 5
 
-The purpose of this assignment is to create a React Single Page App over your developed API.  The interface will allow the users to search for movies, display information about the movie, see stored ratings, and allow the user to enter a rating.
+## Project Description
+A React Single Page Application that interacts with the Assignment 4 API. 
+Users can sign up, log in, view top-rated movies, see movie details with 
+reviews, and submit their own reviews.
 
-## Pre-Requirements
-- Assignment 3 deployed REACT app that supports SignUp and Logon
-- Assignment 4 that supports reviews
+## Deployed React Site
+https://csc3916-assignment5-gzkp.onrender.com
 
-## Requirements
-- Update your API to support storing an image (or image URL) for the movies you have stored.  You will use the image URL in your React application to show the image of movies
-    - New Attribute on the movie collection
-- For this assignment all your endpoints should be protected by JWT authentication
-- Implement the following interfaces
-    - User SignUp and User Logon
-        - Leverage your User mongoDB collection to store new users of the application
-    - Main screen should show the top rated movies (show at least 5)
-        - Your GET /movies endpoint should sort by rating (server side)
-            - Update your /movies (with reviews=true) endpoint to sort by average rating descending
-    - Movie Detail screen, shows the Movie, Image, Actors that were in the movie, aggregated rating for the movie and grid that shows the reviews (username, rating, review)
-    - Extra Credit: (7 points) - chapter 25 of (https://www.amazon.com/dp/B0979MGJ5J?_encoding=UTF8&psc=1&ref_=cm_sw_r_cp_ud_dp_M9YGPJNZWB3BK0P59QX3) Movie Search – show results in a grid, accordion or other list control
-        - Add Search API (HTTP POST) to the API that can take partial movie names or partial actor names
+## API URL (Assignment 4)
+https://csc3916-assignment4-vo4c.onrender.com
 
-## Submissions
-- User is able to Sign-up (name, username, password)
-- User is able to Logon to the application (username, password)
-- User is able to see list of movies and select a movie to see the detail screen (top rated movies displayed)
-- User is able to enter a review on the detail page (enter a rating and comment) – the logged in user’s username will be associated with the review (as captured from the JSON Web Token)
+## Features
+- User signup with name, username and password
+- User login with username and password
+- Top rated movies displayed on main screen sorted by average rating
+- Movie detail screen showing image, actors, average rating and reviews
+- Submit a review with rating and comment from the detail page
+- Logged in username is automatically associated with each review
 
-## Rubic
-- -3 Not able to add comments
-- -2 Not aggregating rating (average rating)
-- -3 if not pointed to correct end point (e.g Hw4 endpoint)
-- -5 if you don’t have a react web site deployed 
+## Installation
 
-## Resources
-- https://github.com/facebook/create-react-app
-- https://github.com/mars/create-react-app-buildpack#user-content-requires
+Clone the repository and install dependencies:
 
+    git clone https://github.com/Kritikaajoshi/CSC3916_Assignment5
+    cd CSC3916_Assignment5
+    npm install
+    npm start
+
+## Environment Variables
+
+| Variable | Description |
+|----------|-------------|
+| REACT_APP_API_URL | URL of the Assignment 4 API |
